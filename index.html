@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="AI powered crop recommendation for smarter farming." />
+    <title>AgriMind | AI Crop Recommendation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="AgriMind home"><span class="brand-mark">✦</span> AgriMind</a>
+      <nav aria-label="Primary navigation">
+        <a href="#how-it-works">How it works</a>
+        <a href="#recommend">Get advice</a>
+        <a href="#benefits">Benefits</a>
+      </nav>
+      <a class="header-cta" href="#recommend">Try the AI <span>→</span></a>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> SMARTER DECISIONS, BETTER HARVESTS</p>
+          <h1>The right crop.<br /><em>For your soil.</em></h1>
+          <p class="hero-text">Our AI turns your field data into a clear, personalized crop recommendation — so every season starts with confidence.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#recommend">Find my best crop <span>→</span></a>
+            <a class="button button-text" href="#how-it-works">See how it works <span>↓</span></a>
+          </div>
+          <div class="trust-row">
+            <div class="avatars"><b>R</b><b>S</b><b>M</b><b>A</b></div>
+            <p><strong>2,000+ farmers</strong><br />growing smarter with AgriMind</p>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="Illustration of crops growing in a field">
+          <div class="sun"></div><div class="cloud cloud-one"></div><div class="cloud cloud-two"></div>
+          <div class="hill hill-back"></div><div class="hill hill-front"></div>
+          <div class="field-lines"></div>
+          <div class="plant plant-one"><i></i><i></i><i></i></div>
+          <div class="plant plant-two"><i></i><i></i><i></i></div>
+          <div class="plant plant-three"><i></i><i></i><i></i></div>
+          <div class="floating-card weather-card"><span class="card-icon">☀</span><div><small>FIELD WEATHER</small><strong>28°C · Clear</strong></div></div>
+          <div class="floating-card score-card"><small>SOIL HEALTH SCORE</small><strong><span>92</span>/100</strong><div class="score-line"><i></i></div></div>
+        </div>
+      </section>
+
+      <section class="stats">
+        <div><strong>89%</strong><span>recommendation accuracy</span></div>
+        <div><strong>30+</strong><span>crops analysed</span></div>
+        <div><strong>24/7</strong><span>AI-powered guidance</span></div>
+        <div><strong>+18%</strong><span>average yield improvement</span></div>
+      </section>
+
+      <section class="how-section" id="how-it-works">
+        <div class="section-intro"><p class="eyebrow"><span></span> SIMPLE BY DESIGN</p><h2>Good advice begins<br />with your field.</h2></div>
+        <div class="steps">
+          <article><span class="step-number">01</span><div class="step-icon soil">◒</div><h3>Tell us your conditions</h3><p>Share your soil nutrients, pH level, local climate, and rainfall.</p></article>
+          <article><span class="step-number">02</span><div class="step-icon brain">✦</div><h3>Let our AI analyse</h3><p>Our model finds patterns across millions of growing conditions.</p></article>
+          <article><span class="step-number">03</span><div class="step-icon crop">♧</div><h3>Grow with clarity</h3><p>Get the best crop match plus practical planting guidance.</p></article>
+        </div>
+      </section>
+
+      <section class="recommend-section" id="recommend">
+        <div class="recommend-copy"><p class="eyebrow light"><span></span> YOUR FIELD, UNDERSTOOD</p><h2>Ready to meet your<br /><em>best crop match?</em></h2><p>Enter a few details about your farm. Our recommendation takes less than a minute.</p><div class="mini-note"><span>✓</span> No account needed · Free to use</div></div>
+        <form id="crop-form" class="crop-form">
+          <label>Soil type<select id="soil"><option value="Loamy">Loamy</option><option value="Clay">Clay</option><option value="Sandy">Sandy</option><option value="Silty">Silty</option></select></label>
+          <div class="form-grid"><label>Nitrogen (N)<input id="nitrogen" type="number" value="85" min="0" max="200" /></label><label>pH level<input id="ph" type="number" value="6.5" min="0" max="14" step="0.1" /></label></div>
+          <label>Rainfall (mm / year)<input id="rainfall" type="number" value="900" min="0" max="5000" /></label>
+          <button class="button button-primary form-submit" type="submit">Get my recommendation <span>→</span></button>
+        </form>
+        <div id="result" class="result-card" aria-live="polite"></div>
+      </section>
+
+      <section class="benefits" id="benefits">
+        <div><p class="eyebrow"><span></span> GROW WITH CONFIDENCE</p><h2>Data that feels<br />down to earth.</h2></div>
+        <div class="benefit-list"><article><b>01</b><div><h3>Made for real farms</h3><p>Designed around the decisions farmers actually make, season after season.</p></div></article><article><b>02</b><div><h3>Simple, useful insights</h3><p>No complicated charts. Just practical guidance you can act on today.</p></div></article><article><b>03</b><div><h3>Better for the land</h3><p>Match crops to conditions and make the most of every natural resource.</p></div></article></div>
+      </section>
+    </main>
+    <footer><a class="brand" href="#home"><span class="brand-mark">✦</span> AgriMind</a><p>AI-Based Crop Recommendation for Farmers</p><p>Built for a more fruitful future. <span>© 2026</span></p></footer>
+    <script src="script.js"></script>
+  </body>
+</html>
